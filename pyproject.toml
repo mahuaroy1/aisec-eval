@@ -1,0 +1,13 @@
+[project]
+name = "llm-security-eval"
+version = "1.0.0"
+description = "Offline-first LLM security regression evaluation"
+requires-python = ">=3.12"
+dependencies = ["PyYAML>=6.0.2,<7"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
